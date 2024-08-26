@@ -6,7 +6,7 @@ For anyone wishing to add custom biomes to the list of allowed biomes for firefl
         <li>FirefliesTwo</li>
     </mods>
     <match Class="PatchOperationAdd">
-        <xpath>/Defs/FirefliesTwoO.FFConfigDef[defName = "FF_Config"]/allowedBiomes</xpath>
+        <xpath>Defs/FirefliesTwoO.FFConfigDef[defName = "FF_Config"]/allowedBiomes</xpath>
         <value>
             <li>AB_TarPits</li>
         </value>
